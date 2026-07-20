@@ -1,0 +1,167 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#000;
+    color:white;
+}
+
+/* HEADER */
+
+header{
+    background:#ff0080;
+    text-align:center;
+    padding:30px;
+}
+
+header h1{
+    font-size:50px;
+    color:white;
+}
+
+header p{
+    margin-top:10px;
+    font-size:20px;
+}
+
+#search{
+    margin-top:20px;
+    width:60%;
+    padding:12px;
+    border:none;
+    border-radius:30px;
+    font-size:18px;
+}
+
+/* PRODUCTS */
+
+.products{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:25px;
+    padding:40px;
+}
+
+.card{
+    width:270px;
+    background:#111;
+    border:2px solid #ff0080;
+    border-radius:20px;
+    text-align:center;
+    padding:15px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 20px #ff0080;
+}
+
+.card img{
+    width:100%;
+    border-radius:10px;
+}
+
+.card h2{
+    margin-top:15px;
+    color:white;
+}
+
+.card p{
+    margin:10px 0;
+    color:#ff0080;
+    font-size:24px;
+    font-weight:bold;
+}
+
+button{
+    background:#ff0080;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:18px;
+}
+
+button:hover{
+    background:white;
+    color:#ff0080;
+}
+
+/* CONTACT */
+
+.contact{
+    background:#111;
+    text-align:center;
+    padding:40px;
+    margin-top:30px;
+}
+
+.contact h2{
+    color:#ff0080;
+    margin-bottom:15px;
+}
+
+.contact p{
+    font-size:22px;
+    margin-bottom:20px;
+}
+
+.contact a{
+    text-decoration:none;
+}.cart{
+    position:fixed;
+    top:20px;
+    right:20px;
+    background:#ff0080;
+    color:white;
+    padding:12px 20px;
+    border-radius:30px;
+    font-size:20px;
+    font-weight:bold;
+    box-shadow:0 0 15px #ff0080;
+    z-index:999;
+}let total = 0;
+
+const buttons = document.querySelectorAll(".buy");
+const count = document.getElementById("count");
+
+buttons.forEach(button => {
+
+    button.addEventListener("click", () => {
+
+        total++;
+
+        count.textContent = total;
+
+        alert("Le pack a été ajouté au panier !");
+
+    });
+
+});.bio{
+    width:90%;
+    max-width:900px;
+    margin:40px auto;
+    background:#111;
+    border:2px solid #ff0080;
+    border-radius:20px;
+    padding:30px;
+    text-align:center;
+}
+
+.bio h2{
+    color:#ff0080;
+    margin-bottom:20px;
+}
+
+.bio p{
+    color:white;
+    font-size:18px;
+    line-height:1.8;
+}
